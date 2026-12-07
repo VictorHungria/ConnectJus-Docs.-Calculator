@@ -10,7 +10,7 @@ const dataDir = path.resolve(__dirname, '../data');
 const indicesDir = path.join(dataDir, 'indices');
 
 // Lista explícita dos fetchers a serem executados
-const FETCHERS_TO_RUN = ['ipca.js', 'selic-diaria.js', 'taxa-legal.js'];
+const FETCHERS_TO_RUN = ['ipca.js', 'selic-diaria.js', 'taxa-legal.js', 'inpc.js', 'igpm.js', 'ipca-e.js', 'tr.js', 'incc.js'];
 
 async function runFetcher(scriptPath) {
     try {

@@ -1,7 +1,12 @@
 {
   "indices": [
+    "igpm.json",
+    "incc.json",
+    "inpc.json",
+    "ipca-e.json",
     "ipca.json",
     "selic-diaria.json",
-    "taxa-legal.json"
+    "taxa-legal.json",
+    "tr.json"
   ]
 }
